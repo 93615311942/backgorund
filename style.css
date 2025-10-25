@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(17, 17, 17);
+}
+div{
+    transform: rotate3d(hotpink);
+    text-transform: capitalize;
+    color:hotpink;
+}
+table{
+    border: 1cm;
+    background-color:white;
+    border-color: green;
+    left: 2px;
+    right: 2px;
+    top: 1px;
+    bottom: 3px;
+    color: rgb(49, 46, 46);
+    text-emphasis-color: skyblue;
+    navigation:;
+
+}
+
+
